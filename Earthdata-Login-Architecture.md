@@ -15,7 +15,7 @@ to this
 ```
 my $redir = $r->{'state'};
 ```
-More modifications might be necessary but it looks like the dynamic redirect is [already in place](https://github.com/asfadmin/vertex/blob/faba5702b8963bb0a9ac9d7c7008df0e91557c6a/URSA2-perl-module/lib/URSA2/Controller/services.pm#L342-L349), it's
+More modifications might be necessary with passing the cookie along to the dynamic redirect url but it looks like the code for doing the redirect is [already in place](https://github.com/asfadmin/vertex/blob/faba5702b8963bb0a9ac9d7c7008df0e91557c6a/URSA2-perl-module/lib/URSA2/Controller/services.pm#L342-L349), it's
 just using a param that isn't supported by Earthdata.
 
 Then when opening the login window pass login finished page as the state query param. 
