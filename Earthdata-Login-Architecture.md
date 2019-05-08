@@ -1,16 +1,16 @@
 # Vertex Earthdata Login
 
-Then when opening the login window pass login finished page as the state query param. 
-
-### Example
-
-Here is a rough estimate of what the js will look like on the client side:
+Here is a  what the js might look like on the client side:
  
+## Flowchart
+
+![Vertex earthdata login flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/login-flowchart.png)
+
 ```
 const url = 'https://urs.earthdata.nasa.gov/oauth/authorize' +
   '?client_id=BO_n7nTIlMljdvU6kRRB3g&response_type=code' +
-  '&redirect_uri=https://vertex.daac.asf.alaska.edu/services/urs4_token_request' +
-  '&state=${vertex_url}/login_finished';
+  '&redirect_uri=${ auth_api_url }' + // Redirect to auth api when done
+  '&state=${vertex_url}/login_finished'; // Redirect back to application
 
 const loginWindow = window.open(
   url,
@@ -21,7 +21,3 @@ const loginWindow = window.open(
 /* ...Grable the datapool cookie from the window if it isn't already set */
 ```
  
-## Flowchart
-This is a flowchart of the whole processes. The access_token will just be the datapool cookie in this situation.
-
-![Vertex earthdata login flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/login-flowchart.png)
