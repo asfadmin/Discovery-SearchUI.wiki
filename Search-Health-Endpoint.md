@@ -1,4 +1,4 @@
-## Endpoint format
+## Health endpoint format
 
 ```
 {
