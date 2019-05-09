@@ -5,7 +5,7 @@
   "ASFSearchAPI": {
     "ok?": true
   },
-  "CMR": {
+  "CMRSearchAPI": {
     "echo": {
       "ok?": true
     },
