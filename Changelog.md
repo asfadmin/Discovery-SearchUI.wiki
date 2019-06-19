@@ -1,6 +1,6 @@
-## June 20 2
+## June 20 2019
 
-019* Improve format of lat/lon mouse position
+* Improve format of lat/lon mouse position
 * Add search loading bar
 * Show earthdata username when logged in and create a more explicit logout button
 * Switch to virtual scrolling instead of paging
