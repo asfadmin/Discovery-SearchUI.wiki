@@ -1,3 +1,10 @@
+## Public Release - July 23 2019
+### Landing
+![Landing Page](https://github.com/asfadmin/SearchUI/blob/devel/wiki/dev-screenshots/release-july-23/july-21-release--no-results.png)
+
+### Results w/ selected scene
+![Landing Page](https://github.com/asfadmin/SearchUI/blob/devel/wiki/dev-screenshots/release-july-23/july-21-release--selected-scene.png)
+
 ## Sprint Review - June 20 2019
 ### Landing
 ![Landing Page](https://github.com/asfadmin/SearchUI/blob/devel/wiki/dev-screenshots/sprint-june-20/vertex-june-20.jpg)
