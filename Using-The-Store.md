@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/media/DNU_mOQWsAAn0U6.jpg:large)
 # Getting data from the store
 
 ## State
