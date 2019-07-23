@@ -1,3 +1,7 @@
+# Docs
+* [NgRx Intro](https://medium.com/frontend-fun/angular-ngrx-a-clean-and-clear-introduction-4ed61c89c1fc)
+* [NgRx Selectors](https://ngrx.io/guide/store/selectors)
+
 ![](https://pbs.twimg.com/media/DNU_mOQWsAAn0U6.jpg:large)
 # Getting data from the store
 
