@@ -29,6 +29,15 @@
 * Remove banner pointing to old vertex
 * Reduce decimal places in polygon AOI input
 
+## August 13 2019 [#510](https://github.com/asfadmin/SearchUI/pull/510)
+
+* Improve how meatball and map controls interact with map
+* Add animations for additional filters and aoi options on enter and exit
+* Add tooltip on map when drawing shapes
+* Make path/frame inputs have similar error behavior to date inputs
+* Add missing beam modes on ALOS dataset and cleanup/reorder attributes on all datasets
+* Show additional search params in nav bar
+
 ## June 20 2019
 
 * Improve format of lat/lon mouse position
