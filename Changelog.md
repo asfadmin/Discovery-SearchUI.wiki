@@ -38,6 +38,23 @@
 * Add missing beam modes on ALOS dataset and cleanup/reorder attributes on all datasets
 * Show additional search params in nav bar
 
+## July 24 2019 [#460](https://github.com/asfadmin/SearchUI/pull/460)
+
+* Remove kml as listed import format
+* Add time back to downloaded metadata files
+* Update site meta description
+
+## July 23 2019 [#457](https://github.com/asfadmin/SearchUI/pull/457)
+
+* Update branding to 'ASF Data Search'
+* Remove unused hamburger menu
+* flexible scene/file name lengths depending on screen size
+* Use unwrapped polygons from api for nice display on date line
+
+## July 22 2019 [#451](https://github.com/asfadmin/SearchUI/pull/451)
+
+* Fix sea ice link in thematic dataset menu
+
 ## June 20 2019
 
 * Improve format of lat/lon mouse position
