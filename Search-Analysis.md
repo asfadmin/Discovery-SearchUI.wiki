@@ -24,6 +24,19 @@
         SEASAT: 7
         SB: 3
 
+    Date Searches:
+        None: 5613
+        Both: 3802
+        Start: 159
+        End: 45
+
+        Most Popular Ranges (days, amount):
+            Aprox Month (26-31 days): 388 searches
+            Day (1,2 or 3 days): 299 searches
+            ALOS date range (1802 days): 228 searches
+            Year (365-366 days):  206 searches
+            Aprox 2 Months (61-62 days): 101 searches
+            Half Month (15 days): 49 searches
    
     Paths:
         Total: 1097
