@@ -20,3 +20,5 @@
         250: 8776
         1000: 225
         5000: 346
+
+![Heatmap of user searches by Area of Interest ](https://github.com/asfadmin/SearchUI/blob/devel/wiki/centroid-heatmap-json-small.png)
