@@ -9,7 +9,22 @@
             Total: 9619
             With AOI: 8878
             Without AOI: 741
+    
+    Dataset Searches:
+        SENTINEL-1: 4670
+        ALOS: 4107
+        RADARSAT-1: 171
+        SMAP: 148
+        UAVSAR: 91
+        SENTINEL-1 INTERFEROGRAM (BETA): 45
+        JERS-1: 39
+        ERS: 32
+        AIRSAR: 23
+        SA: 11
+        SEASAT: 7
+        SB: 3
 
+   
     Paths:
         Total: 1097
         Single Value: 992
