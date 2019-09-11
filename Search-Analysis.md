@@ -1,5 +1,8 @@
 # Analysis from Jul 23 to Aug 30 2019
 
+ Data:
+    Start Date: Jul 23, 2019
+    End Date: Aug 30, 2019
     Searches:
         Total: 42584
         With AOI: 38636
@@ -9,7 +12,7 @@
             Total: 9619
             With AOI: 8878
             Without AOI: 741
-    
+
     Dataset Searches:
         SENTINEL-1: 4670
         ALOS: 4107
@@ -37,7 +40,30 @@
             Year (365-366 days):  206 searches
             Aprox 2 Months (61-62 days): 101 searches
             Half Month (15 days): 49 searches
-   
+
+    Product Types (10 most common):
+        SENTINEL-1:
+            SLC: 1401
+            GRD_HD: 391
+            GRD_HS: 95
+            GRD_MD: 60
+            GRD_MS: 33
+            METADATA_GRD_HD: 26
+            METADATA_SLC: 25
+
+        ALOS:
+            RTC_HI_RES: 459
+            L1.0: 126
+            L1.1: 72
+            RTC_LOW_RES: 32
+            KMZ: 14
+            L1.5: 11
+
+        OTHER:
+            UAVSAR:PAULI: 19
+            RADARSAT-1:L1: 14
+
+
     Paths:
         Total: 1097
         Single Value: 992
