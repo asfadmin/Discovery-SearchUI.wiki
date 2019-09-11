@@ -1,6 +1,5 @@
 # Analysis from Jul 23 to Aug 30 2019
 
- Data:
     Start Date: Jul 23, 2019
     End Date: Aug 30, 2019
     Searches:
@@ -74,5 +73,6 @@
         250: 8776
         1000: 225
         5000: 346
+
 
 ![Heatmap of user searches by Area of Interest ](https://github.com/asfadmin/SearchUI/blob/devel/wiki/centroid-heatmap-json-small.png)
