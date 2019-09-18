@@ -1,6 +1,6 @@
 # Vertex Earthdata Login
 
-Here is a  what the js might look like on the client side:
+Docs for URS can be found [here](https://wiki.earthdata.nasa.gov/display/URSFOUR/Working+With+The+Earthdata+Login+API). Here is a  what the js might look like on the client side:
  
 ## Flowchart
 
@@ -20,6 +20,7 @@ const loginWindow = window.open(
 
 /* ...Grable the datapool cookie from the window if it isn't already set */
 ```
+
 ## Login Process using asf-urs api
 
 1. Vertex opens a new window with the oauth/authorize url. where the redirect_uri query param is asf-urs url and the state query param is vertex's url
