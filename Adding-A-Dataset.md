@@ -1,3 +1,5 @@
+See https://github.com/asfadmin/SearchAPI/wiki/Adding-a-Dataset for similar guidance as it pertains to the Search API
+
 # Metadata Parameters
 
 |  **Mandatory**         |                                                                                                                      |   |
