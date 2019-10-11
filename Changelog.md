@@ -1,3 +1,15 @@
+## October 11 2019 [#624](https://github.com/asfadmin/SearchUI/pull/624/files)
+
+- Select first scene when results load if none is already selected
+- Update style of search filters to mimic download queue
+- Update icons on scene metadata for adding values as filters
+- Hide AOI controls when in list search mode
+- Major update to browse dialog: allow pan and zoom in on browse's, list of scenes browse images, show scenes metadata, allow for products to be queued and downloaded
+- Make result polygons transparent so features on map can still be seen when results are loaded
+- Limit file size when importing AOI from file to 10 MB
+- Various bug fixes and UI improvements 
+- When in `dev mode` show selected maturity and save selection between page loads
+
 ## September 3 2019 [#556](https://github.com/asfadmin/SearchUI/pull/556/files)
 
 * Use correct map tile size (512x512) in openlayers
