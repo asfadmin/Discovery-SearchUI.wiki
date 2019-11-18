@@ -1,3 +1,7 @@
+## November 18, 2019 [#681](https://github.com/asfadmin/SearchUI/pull/681)
+
+... fill this out!
+
 ## October 11 2019 [#624](https://github.com/asfadmin/SearchUI/pull/624/files)
 
 - Select first scene when results load if none is already selected
