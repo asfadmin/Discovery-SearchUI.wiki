@@ -1,6 +1,16 @@
 ## November 18, 2019 [#681](https://github.com/asfadmin/SearchUI/pull/681)
 
-... fill this out!
+# Add full featured mobile support!
+
+- Realizable results menu
+- Add [banner service](https://github.com/asfadmin/SearchBanner) based off google calendar
+- Toggle filtering scenes with no browse images in browse viewer
+- Hide filters in nav-bar as screen gets smaller to reduce wasted space. Hidden filters are moved into the filters menu.
+- Update links that changed with new website deployment
+- Update dataset subtype filter to match other filters
+- Add clear button to path/frame filter
+- Small performance improvements
+ 
 
 ## October 11 2019 [#624](https://github.com/asfadmin/SearchUI/pull/624/files)
 
