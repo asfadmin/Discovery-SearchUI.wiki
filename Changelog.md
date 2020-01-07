@@ -1,3 +1,11 @@
+## December 19, 2019 [#707](https://github.com/asfadmin/SearchUI/pull/707)
+
+- Browse image view now supports multiple browse images for a single scene
+- Browse image viewer refactored to use flexbox and not overflow bottom of dialog
+- Removed checkbox from browse viewer on mobile
+- Auth uses more direct method for login and jwt for urs username
+- Remove `queue` from wording when talking about `download queue` to match label in header and just be `downloads`
+
 ## November 18, 2019 [#681](https://github.com/asfadmin/SearchUI/pull/681)
 
 # Add full featured mobile support!
