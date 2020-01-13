@@ -1,1 +1,0 @@
-![Layout Flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v3-mockups/search-ui-flowchart-V3.png)
