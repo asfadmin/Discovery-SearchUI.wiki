@@ -1,6 +1,6 @@
-## V1 Mockups
+## V3 Mockups
 
-![V1 Flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v1-mockups/search-ui-flowchart-V1.png)
+![Layout Flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v3-mockups/search-ui-flowchart-V3.png)
 
 ## V2 Mockups
 
@@ -14,6 +14,6 @@
 
 ![Vertex Saved Searches Mockup](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v2-mockups/v2-mockups-3.png)
 
-## V3 Mockups
+## V1 Mockups
 
-![Layout Flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v3-mockups/search-ui-flowchart-V3.png)
+![V1 Flowchart](https://github.com/asfadmin/SearchUI/blob/devel/wiki/v1-mockups/search-ui-flowchart-V1.png)
