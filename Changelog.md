@@ -1,3 +1,10 @@
+## January 29, 2020 [#753](https://github.com/asfadmin/Discovery-SearchUI/pull/753)
+
+- Add a dialog for saving geographic and list searches across devices
+- Profile preferences (default dataset, max results, map layer)
+- Add campaign to info bar
+- Add `vertex-retired.daac.asf.alaska.edu` to list of url to redirect to `search.asf.alaska.edu`
+
 ## December 19, 2019 [#707](https://github.com/asfadmin/SearchUI/pull/707)
 
 - Browse image view now supports multiple browse images for a single scene
