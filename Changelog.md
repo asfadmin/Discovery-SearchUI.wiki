@@ -1,3 +1,17 @@
+
+## February 20, 2020 [#777](https://github.com/asfadmin/Discovery-SearchUI/pull/777)
+
+- Search button now has **controls for saved searches** and search history
+- Add **search history** option when in sidebar, saves last 10 searches
+- Button to save current search in search-button menu
+- Update to **angular 9** as well as update npm packages
+- Improve styles and format of saved search sidebar
+- Use `jsonlite2` for more condensed api response
+- Refactor `dataset` and `product-type` selector, env file format, customize env (test only)
+- Update google analytics
+- Allow for test URS to be used for auth (test only)
+- Datasets now just in models file instead of filters store
+
 ## January 29, 2020 [#753](https://github.com/asfadmin/Discovery-SearchUI/pull/753)
 
 - Add a dialog for saving geographic and list searches across devices
