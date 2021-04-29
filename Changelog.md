@@ -1,3 +1,14 @@
+## April 29, 2021 [#1186](https://github.com/asfadmin/Discovery-SearchUI/pull/1186)
+
+- Create unified vertex notification system 
+- Integrate new info and error notification calendars 
+- Better support for insar and autorift jobs in on demand queue and when viewing processed products
+- Improve mobile view of On Demand queue
+- Save search state when Search Type is changed (for geo -> baseline -> geo workflow)
+- Add to on demand queue menu normalized across all search types (this was to remove confusion about what processing type was being added to on demand queue)
+- Add help icons to add to on demand queue menu
+- Add job product name filter with autocomplete to on demand searches (for filtering on demand jobs by scene name)
+- Add `dem_name` as option for on demand RTC jobs
 
 ## February 20, 2020 [#777](https://github.com/asfadmin/Discovery-SearchUI/pull/777)
 
