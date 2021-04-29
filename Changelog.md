@@ -10,6 +10,50 @@
 - Add job product name filter with autocomplete to on demand searches (for filtering on demand jobs by scene name)
 - Add `dem_name` as option for on demand RTC jobs
 
+## April 2, 2021 [#1153](https://github.com/asfadmin/Discovery-SearchUI/pull/1153)
+
+- Include baseline values in all formats when exporting metadata from Baseline Tool
+- On Demand single-tab clearing
+- Add option to copy product URLs from download queue
+- UI performance improvements
+- Add functionality for in-app notification (toastr)
+
+## March 24, 2021 [#1132](https://github.com/asfadmin/Discovery-SearchUI/pull/1132)
+
+- Baseline tool seasonal filtering
+- InSAR GAMMA On Demand support
+- autoRIFT On Demand support
+- On Demand workflow overhaul
+- Download Queue overhaul
+- Various bugfixes
+
+## February 24, 2021 [#1088](https://github.com/asfadmin/Discovery-SearchUI/pull/1088)
+
+- Add support for PALSAR L2.2
+
+## February 19, 2021 [#1085](https://github.com/asfadmin/Discovery-SearchUI/pull/1085)
+
+- Add url linging to Dialog's (on demand queue, download queue, help dialog's)
+
+## January 28, 2021 [#1060](https://github.com/asfadmin/Discovery-SearchUI/pull/1060)
+
+- GRD_HS support for HyP3
+- filter non-ASF data from on-demand list
+
+## January 20, 2021 [#1055](https://github.com/asfadmin/Discovery-SearchUI/pull/1055)
+
+- AoI wrapping fix
+- Filter GRFN data out of S1 searches
+- Add "Z" indicator to all timestamps
+- Add Vertex commit/version info to developer menu
+- Allow on-demand/download queues to be opened even if empty, for access to help/info therein
+- Fix focus-grab of Feedback button in queues
+- Clarified label on some dates attached to on demand products (scene date vs. processing date)
+
+## December 15, 2020 [#1033](https://github.com/asfadmin/Discovery-SearchUI/pull/1033)
+
+- Add new input for ASF Global search
+
 ## February 20, 2020 [#777](https://github.com/asfadmin/Discovery-SearchUI/pull/777)
 
 - Search button now has **controls for saved searches** and search history
