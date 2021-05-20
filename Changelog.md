@@ -1,8 +1,18 @@
-## May, 20 2021 [#1186](https://github.com/asfadmin/Discovery-SearchUI/pull/1216)
+## May, 20 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1216)
 
 - Support for handling products with multiple orbits
 - Add new InSAR parameters (include dem, include inc. map, include, wrapped phase)
 - Update formatting, los to LOS
+
+## May, 5 2021 [#1194](https://github.com/asfadmin/Discovery-SearchUI/pull/1194)
+
+* Fix bug where switching search type's does an auto-search on an empty search
+* Disable auto search from save state on on demand searches
+* Add docs link to on demand queue header
+* Fix visual glitch with results menu resize handle
+* Fix bug where vertex wouldn't search first minute of the day
+* hyp3 Info links point to product's page
+* Processing options are cleared when queue is fully cleared
 
 ## April 29, 2021 [#1186](https://github.com/asfadmin/Discovery-SearchUI/pull/1186)
 
