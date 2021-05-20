@@ -1,3 +1,9 @@
+## May, 20 2021 [#1186](https://github.com/asfadmin/Discovery-SearchUI/pull/1216)
+
+- Support for handling products with multiple orbits
+- Add new InSAR parameters (include dem, include inc. map, include, wrapped phase)
+- Update formatting, los to LOS
+
 ## April 29, 2021 [#1186](https://github.com/asfadmin/Discovery-SearchUI/pull/1186)
 
 - Create unified vertex notification system 
