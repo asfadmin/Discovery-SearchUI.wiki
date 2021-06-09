@@ -1,3 +1,15 @@
+## June 7, 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1234)
+
+- Improved behavior when switching search types
+- Pagination support for HyP3 processed jobs
+- SBAS auto searches when appropriate
+- Improved download queue scrolling across device types
+- Add search/cancel buttons to filter dialogs and do not auto-search when changing filters
+- Show developer->network activity item in hamburger menu on mobile
+- Support for multi-orbit products
+- Refactors, minor bug fixes
+- 3rd party library updates
+
 ## May, 20 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1216)
 
 - Support for handling products with multiple orbits
