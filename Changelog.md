@@ -1,4 +1,4 @@
-## June 19, 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1278)
+## June 19, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1278)
 
 - Search results center column overhaul
 - Option to save filter sets
@@ -20,7 +20,7 @@
 - Reorganize Search button pulldown menu
 - Options to re-submit/re-queue previous On Demand jobs
 
-## June 7, 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1234)
+## June 7, 2021 [#1234](https://github.com/asfadmin/Discovery-SearchUI/pull/1234)
 
 - Improved behavior when switching search types
 - Pagination support for HyP3 processed jobs
