@@ -1,3 +1,25 @@
+## June 19, 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1278)
+
+- Search results center column overhaul
+- Option to save filter sets
+- User-defined processing queue sort options
+- Basic granule/product list search file import (csv, geojson, kml, metalink)
+- More message normalization to toast framework
+- Toast messages formatting improvements
+- Respect auth expiration
+- Better handling of HyP3 auth errors
+- Bulk Download filename fix (always matches help description within file now)
+- Upgrade to Angular 12 and Material 12
+- Improved documentation links re: HyP3
+- Experimental SBAS overlap requirement filter options (non-prod only until we like the solution)
+- Use "reference" parameter on SearchAPI baseline queries
+- Prune unused actions (maintenance/upkeep)
+- Link to documentation for SBAS and Baseline in filters panel
+- Automatically open SBAS and Baseline filters panel if no reference scene provided
+- AOI Import button on map tool ribbon
+- Reorganize Search button pulldown menu
+- Options to re-submit/re-queue previous On Demand jobs
+
 ## June 7, 2021 [#1216](https://github.com/asfadmin/Discovery-SearchUI/pull/1234)
 
 - Improved behavior when switching search types
