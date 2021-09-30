@@ -1,3 +1,23 @@
+## August 19, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1328)
+
+- Toggle to add lat/lon gridlines to map
+- Update code to use strict template mode
+- Update styling on file import landing pad
+- Add option to user profile to control number of concurrent downloads
+- In supported browser/files use allow users to download files using the download queue as a download manager
+- Toggle off RAW data filtering if search is only RAW data
+
+## August 5, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1314)
+
+- Add default search filters to user preferences
+- Change master to reference for sbas/baseline
+- Add help link to each filter section
+- Add file landing pad to list search
+- Move file upload landing pad into geo-search filters
+- Expired jobs can be added back to queue or resubmitted
+- Add toasts for when duplicate jobs get added
+- Allow for custom product searches to be saved/loaded
+
 ## June 19, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1278)
 
 - Search results center column overhaul
