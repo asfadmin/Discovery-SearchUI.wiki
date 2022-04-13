@@ -1,3 +1,9 @@
+## August 26, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1337)
+
+- Improved csv processing for list importing
+- Confirmation dialog with saved searches
+- Better errors for file imports
+
 ## August 19, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1328)
 
 - Toggle to add lat/lon gridlines to map
