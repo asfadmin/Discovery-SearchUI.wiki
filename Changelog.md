@@ -1,11 +1,11 @@
-## March 29, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1504)
+## March 29, 2022 [#1504](https://github.com/asfadmin/Discovery-SearchUI/pull/1504)
 
 - Fix mobile map controls
 - Update working on some on demand buttons
 - Fix spelling mistakes throughout codebase
 - Update dataset info links
 
-## March 1, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1498)
+## March 1, 2022 [#1498](https://github.com/asfadmin/Discovery-SearchUI/pull/1498)
 
 - Add "experimental" indicator to download queue's Download All feature
 - Use product name instead of input scene name when listing On Demand products in download queue
@@ -15,19 +15,19 @@
 - Map toolbar is now collapsible and no longer draggable
 - Event Search products can now be pinned for persistent map overlay directly from their image preview in the center column
 
-## February 17, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1493)
+## February 17, 2022 [#1493](https://github.com/asfadmin/Discovery-SearchUI/pull/1493)
 
 - Map toolbar overhaul
 - Disable "download all" option in Download Queue in non-supported browsers
 
-## February 10, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1489)
+## February 10, 2022 [#1489](https://github.com/asfadmin/Discovery-SearchUI/pull/1489)
 
 - Download manager!
 - On Demand/Subscription UI improvements
 - Improved formatting on various screen sizes
 - Re-introduce help icons to scene On Demand controls
 
-## January 20, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1483)
+## January 20, 2022 [#1483](https://github.com/asfadmin/Discovery-SearchUI/pull/1483)
 
 - Update to Angular 13
 - SBAS pair offset fixes (use first scene as reference in each pair)
@@ -46,7 +46,7 @@
 - Improve visibility of "approximate placement" indicator on browse images on map
 - UI formatting improvements throughout
 
-## December 21, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1456)
+## December 21, 2021 [#1456](https://github.com/asfadmin/Discovery-SearchUI/pull/1456)
 
 - Notifies user when search is out of date on geo search, changes "Search" to "Update"
 - Zoom level persists between browse selection in image viewer
@@ -55,7 +55,7 @@
 - Add look vectors option to mintpy
 - Gray Checkbox visibility improvements
 
-## December 2, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1433)
+## December 2, 2021 [#1433](https://github.com/asfadmin/Discovery-SearchUI/pull/1433)
 
 - Add icons to event search
 - Add notification when event has no products
@@ -66,31 +66,31 @@
 - Move css from htlm files into classes
 - Bug fixes
 
-## November 1, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1380)
+## November 1, 2021 [#1380](https://github.com/asfadmin/Discovery-SearchUI/pull/1380)
 
 - Update README re: local dev instances
 - Fix extraneous Subscription parameters issue
 - Fix spelling mistakes throughout codebase
 
-## October 27, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1375)
+## October 27, 2021 [#1375](https://github.com/asfadmin/Discovery-SearchUI/pull/1375)
 
 - On Demand Subscriptions
 - SARVIEWS code added but feature disabled temporarily
 
-## September 29, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1345)
+## September 29, 2021 [#1345](https://github.com/asfadmin/Discovery-SearchUI/pull/1345)
 
 - Deployment script for setting branches on personal dev vertex deployments
 - Add 'apply water mask option' for on demand insar processing
 - fixes baseline export bulk-download.py download
 - Style updates for scene detail
 
-## August 26, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1337)
+## August 26, 2021 [#1337](https://github.com/asfadmin/Discovery-SearchUI/pull/1337)
 
 - Improved csv processing for list importing
 - Confirmation dialog with saved searches
 - Better errors for file imports
 
-## August 19, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1328)
+## August 19, 2021 [#1328](https://github.com/asfadmin/Discovery-SearchUI/pull/1328)
 
 - Toggle to add lat/lon gridlines to map
 - Update code to use strict template mode
@@ -99,7 +99,7 @@
 - In supported browser/files use allow users to download files using the download queue as a download manager
 - Toggle off RAW data filtering if search is only RAW data
 
-## August 5, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1314)
+## August 5, 2021 [#1314](https://github.com/asfadmin/Discovery-SearchUI/pull/1314)
 
 - Add default search filters to user preferences
 - Change master to reference for sbas/baseline
