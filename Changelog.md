@@ -1,4 +1,70 @@
+## March 29, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1504)
 
+- Fix mobile map controls
+- Update working on some on demand buttons
+- Fix spelling mistakes throughout codebase
+- Update dataset info links
+
+## March 1, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1498)
+
+- Add "experimental" indicator to download queue's Download All feature
+- Use product name instead of input scene name when listing On Demand products in download queue
+- Browse image selection for map overlay is now synced with browse image selection in search results center column
+- Browse image selection controls no longer in map toolbar
+- More clearly indicate On Demand processing option states
+- Map toolbar is now collapsible and no longer draggable
+- Event Search products can now be pinned for persistent map overlay directly from their image preview in the center column
+
+## February 17, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1493)
+
+- Map toolbar overhaul
+- Disable "download all" option in Download Queue in non-supported browsers
+
+## February 10, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1489)
+
+- Download manager!
+- On Demand/Subscription UI improvements
+- Improved formatting on various screen sizes
+- Re-introduce help icons to scene On Demand controls
+
+## January 20, 2022 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1483)
+
+- Update to Angular 13
+- SBAS pair offset fixes (use first scene as reference in each pair)
+- SBAS AOI functionality
+- Minimum SBAS temporal overlap now 1 day
+- Improve "reference scene" terminology usage in SBAS/Baseline
+- Improved SBAS slider control
+- Add mini map overlay
+- Map cursor changes
+- On Demand processing option layout improvements
+- Corrected available options for some Subscription types
+- Improved default Subscription options
+- Added "Configure for MintPy" processing option
+- Fix persistence of SBAS filters when switching to On Demand
+- Fix search results scroll indexing bug
+- Improve visibility of "approximate placement" indicator on browse images on map
+- UI formatting improvements throughout
+
+## December 21, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1456)
+
+- Notifies user when search is out of date on geo search, changes "Search" to "Update"
+- Zoom level persists between browse selection in image viewer
+- Improve date selection stability
+- Adds error message on invalid subscription start and end dates
+- Add look vectors option to mintpy
+- Gray Checkbox visibility improvements
+
+## December 2, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1433)
+
+- Add icons to event search
+- Add notification when event has no products
+- Add event search products info to image dialog
+- Move path/frame filter to be and aoi option for on demand subscriptions
+- Allow for multiple polarizations for on demand subscriptions
+- Reorganize and restyle map controls
+- Move css from htlm files into classes
+- Bug fixes
 
 ## November 1, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1380)
 
