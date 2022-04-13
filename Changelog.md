@@ -1,3 +1,23 @@
+
+
+## November 1, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1380)
+
+- Update README re: local dev instances
+- Fix extraneous Subscription parameters issue
+- Fix spelling mistakes throughout codebase
+
+## October 27, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1375)
+
+- On Demand Subscriptions
+- SARVIEWS code added but feature disabled temporarily
+
+## September 29, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1345)
+
+- Deployment script for setting branches on personal dev vertex deployments
+- Add 'apply water mask option' for on demand insar processing
+- fixes baseline export bulk-download.py download
+- Style updates for scene detail
+
 ## August 26, 2021 [#1278](https://github.com/asfadmin/Discovery-SearchUI/pull/1337)
 
 - Improved csv processing for list importing
