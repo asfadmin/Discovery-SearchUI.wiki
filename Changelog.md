@@ -1,3 +1,19 @@
+
+## April 20, 2022 [#1527](https://github.com/asfadmin/Discovery-SearchUI/pull/1527)
+
+- Refresh header menu to not use hamburger menu
+- Url copy moved to search button
+- Derived datasets as submenu in search type selector
+- Dedicated help menu
+- Add product type and path/frame filter to event search products
+- Dates filter both products and events in event search
+- Allow products to be sorted (asc/decs) for event search products
+- Show event date in event metadata
+- Move hyp3 url selector into user preferences
+- Automate youtube video lists in help menu
+- Download manager uses native filesystem api (chrome only)
+- Allow for all expired on demand products in a project (subscription) to be resubmitted
+
 ## March 29, 2022 [#1504](https://github.com/asfadmin/Discovery-SearchUI/pull/1504)
 
 - Fix mobile map controls
