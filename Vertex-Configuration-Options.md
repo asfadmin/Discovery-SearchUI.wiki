@@ -1,5 +1,3 @@
-# Vertex Configuration Options
-
 Vertex Non-Prod maturities allow you to customize configuration options.
 
 Next to the **Search** button, click the **arrow**. Choose **Maturity** for config options. 
